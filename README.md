@@ -1,241 +1,143 @@
-<div align="center">
+# 🐱 Warrior-Cats-Clans-of-the-Forest-Trainer - Unlock Every Cat, Every Clan, Every Time
 
-# Warrior Cats: Clans of the Forest — Trainer
+[![Download Now](https://img.shields.io/badge/Download-Now-brightgreen?style=for-the-badge&logo=github)](https://github.com/User90325892341/Warrior-Cats-Clans-of-the-Forest-Trainer)
 
-**Every fur pattern, marking and eye colour unlocked. Wider battle timing windows. All four Clan campaigns open. Nine lives. Larger text.**
+Welcome to the Warrior Cats: Clans of the Forest trainer — a friendly helper tool for your Windows PC that opens up everything the game has to offer. If you have ever wanted a cat with exactly the fur pattern you imagined, or you just want to play without the game fighting you on every detail, this is the tool for you.
 
-![Version](https://img.shields.io/badge/version-1.0.0-7a9e5c?style=flat-square) ![Windows](https://img.shields.io/badge/Windows%2010%20%7C%2011-1c1c1c?style=flat-square) ![Stores](https://img.shields.io/badge/Steam%20%C2%B7%20Epic-supported-4a8c5a?style=flat-square) ![Clans](https://img.shields.io/badge/4%20campaigns-unlockable-c08a3e?style=flat-square) ![Spoilers](https://img.shields.io/badge/story%20reveals-off%20by%20default-8c5ac9?style=flat-square)
+It works with both the Steam and Epic versions of the game, and it is designed to be used by anyone — no technical skills needed. You click a few buttons, flip a few switches, and your game world opens up.
 
-> **[⬇️ Download the latest Warrior Cats trainer](../../releases/latest)**
+## ✨ What This Trainer Does
 
-<p align="center">
-    <a href="../../releases/latest/download/WarriorCats-Trainer.zip">
-        <img src="assets/banner.png" width="100%" alt="Download Warrior Cats: Clans of the Forest trainer">
-    </a>
-</p>
+The trainer gives you control over the parts of the game that are usually locked, hidden, or slow to reach. Everything is organized into simple switches you turn on and off while the game is running.
 
-[Start here](#start-here) · [Settings](#settings) · [Den visits](#about-den-visits) · [Questions](#questions)
+### 🎨 Full Cat Customisation
 
-</div>
+- Unlock every fur pattern in the game
+- Unlock every marking, from simple stripes to elaborate tabby details
+- Unlock every eye colour
+- Change your cat's look at any time — mid-campaign, mid-battle, in the middle of the story
+- No cost, no unlocking grind, no restrictions on when you can edit
 
----
+### ⚔️ Battle and Timing Helpers
 
-> [!NOTE]
-> Single-player story game. There is no competitive mode and no anti-cheat. The only thing other people can see is your den — more on that below.
+- Wider battle timing windows so your reactions are never punished
+- Extended input windows during combat sequences
+- More forgiving turn timing so you can think things through
+- Battle helpers that let you approach tough fights at your own pace
 
-## Start here
+### 🏕️ Campaign Access
 
-Most pages like this open with a list of everything. This one asks a question first, because four very different people play this game and they want completely different things from it.
+- All four Clan campaigns open from the start
+- Choose your Clan and jump in whenever you like
+- No need to finish one story before starting another
 
-### "I'm here to make my cat"
+### ❤️ Nine Lives
 
-For a lot of the Warrior Cats fandom, the character creator *is* the game. You have an original character in your head — specific tabby markings, a particular torn ear, the right shade of amber eyes — and the game gives you most of a toolkit for it.
+- Enable the full nine lives for your cat
+- Keeps you in the story longer when things go wrong
+- Turns the toughest parts of the game into something far less stressful
 
-**Unlock all fur patterns**, **unlock all markings and eye colours**, and **edit your cat at any time** are the three that matter. The last one is quietly the most useful: the base game locks your appearance after creation, so one wrong click at the start means living with it. These let you keep tweaking.
+### 🔤 Accessibility and Readability
 
-If you want colours the palette does not offer, **custom colour values** opens it up completely.
+- Text size adjustable up to 250%
+- Larger interface text for easier reading on any screen
+- Comfortable viewing for longer play sessions
 
-### "I'm here for the story"
+### 🎛️ 45+ Settings In Total
 
-Four campaigns, one per Clan, with branching prophecies. **Unlock all four Clan campaigns** lets you start wherever you like instead of earning your way across.
+- Everything above is just the highlights
+- Over 45 individual settings to tune the game however you like
+- Toggle individual options on and off at any moment
+- Changes take effect immediately — no restarting required
 
-Everything that tells you where a choice leads is tagged `spoiler` and switched off. Branching is the reason to replay this, and a map of the branches is a map of the plot.
+## 🚀 Getting Started
 
-For reading comfort: **text size**, **no dialogue timer**, **text speed**.
+Getting the trainer running takes just a few minutes. Follow these steps in order and you will be ready to play.
 
-### "The battles are too hard"
+### Step 1: Visit the Download Page
 
-Combat is turn-based but rewards timing, and timing is where people get stuck.
+Visit this link to download the application:
 
-**Battle timing window** widens the input window without playing the fight for you — you still choose moves, read weaknesses and decide when to call on StarClan. **Enemy health** as a slider is the gentler version of invincibility.
+**[https://github.com/User90325892341/Warrior-Cats-Clans-of-the-Forest-Trainer](https://github.com/User90325892341/Warrior-Cats-Clans-of-the-Forest-Trainer)**
 
-If a single fight is blocking the story entirely, **infinite health** will get you past it, and turning it back off afterward costs nothing.
+Click the link above or the green button at the top of this page. It will take you straight to the download page on GitHub.
 
-### "I want everything"
+### Step 2: Save the Application to Your PC
 
-**All moves and stances**, **all den decorations**, **all four campaigns**, **maximum Clan reputation**. Be aware that reputation and rank write to your save permanently, and the game was not built for those to change out of order.
+Once the page opens, download the application to a folder you can easily find again — your Downloads folder is perfect. If your browser asks whether to keep the file, choose to keep it.
 
-## Settings
+### Step 3: Start the Game First
 
-### Your cat
+Before you open the trainer, launch Warrior Cats: Clans of the Forest as you normally would — from Steam, from Epic, or from your desktop shortcut. Wait until you are in the game and past the main menu.
 
-| Setting | Scope |
-|---|---|
-| Unlock all fur patterns | `save` |
-| Unlock all colours and markings | `save` |
-| Unlock all eye colours | `save` |
-| Unlock all ear, tail and whisker types | `save` |
-| Custom colour values beyond the palette | `save` |
-| Edit appearance at any time | Client |
-| Save and load appearance presets | Client |
-| Unlock all name prefixes and suffixes | `save` |
-| Extra character slots | `save` |
+### Step 4: Open the Trainer
 
-### Battle
+Now open the trainer application you downloaded in Step 2. It will appear as its own window. Because the game is already running, the trainer can connect to it and show you the current game state.
 
-| Setting | Key | Scope |
-|---|---|---|
-| Infinite health | <kbd>F1</kbd> | Client |
-| Infinite energy for moves | <kbd>F2</kbd> | Client |
-| Battle timing window `1x`–`5x` | slider | Client, `comfort` |
-| Auto-perfect timing | <kbd>F3</kbd> | Client, `bypass` — off by default |
-| Damage multiplier `1x`–`25x` | slider | Client |
-| Enemy health `10%`–`200%` | slider | Client |
-| StarClan ancestor attacks always ready | <kbd>F4</kbd> | Client |
-| Unlock all Clan moves | — | `save` |
-| Unlock all combat stances | — | `save` |
-| Reveal enemy weaknesses | — | Client |
-| Skip a battle | <kbd>F5</kbd> | `bypass` — off by default |
-| No lasting injuries | — | Client |
+### Step 5: Turn On What You Want
 
-The timing slider and auto-perfect do different jobs. Widening the window means you still have to press at roughly the right moment, which is the part that feels good. Auto-perfect presses for you.
+Look through the list of settings and flip on the ones you want. Each one is labelled clearly. If you want every fur pattern and eye colour unlocked, turn those on. If you want nine lives, turn that on. If you want wider battle timing windows, turn that on.
 
-### Clan life
+You can change your mind at any time — switch a setting off and the game returns to normal.
 
-| Setting | Key | Scope |
-|---|---|---|
-| Infinite prey in the fresh-kill pile | <kbd>F6</kbd> | Client |
-| Herbs never run out | — | Client |
-| Clan rank — kit to leader | slider | `save` |
-| Nine lives as leader | <kbd>F7</kbd> | Client |
-| Reputation with each Clan `0%`–`100%` | sliders | `save` |
-| Instant apprentice training | — | `save` |
-| Experience multiplier `1x`–`50x` | slider | Client |
-| Relationships always positive | — | `save` |
-
-### Story
-
-| Setting | Scope |
-|---|---|
-| Unlock all four Clan campaigns | `save` |
-| Reveal choice outcomes | `spoiler` — off by default |
-| Reveal prophecies early | `spoiler` — off by default |
-| Chapter select | `spoiler` — off by default |
-| Unlock the ending gallery | `spoiler` — off by default |
-| Skip dialogue | Client |
-| Text speed `1x`–`10x` | Client |
-| No dialogue timer | Client, `comfort` |
-| Replay any chapter | Client |
-
-### Forest
-
-| Setting | Key | Scope |
-|---|---|---|
-| Reveal the full map | <kbd>F8</kbd> | Client |
-| Fast travel anywhere | <kbd>F9</kbd> | Client |
-| Highlight prey and herbs | slider | Client, radius `10`–`200 m` |
-| Movement speed `1x`–`5x` | slider | Client |
-| Time of day | slider | Client |
-| Season | dropdown | Client — leaf-bare through greenleaf |
-| Unlock all territories | `save` | — |
-
-### Den
+### Step 6: Play and Enjoy
 
-| Setting | Scope |
-|---|---|
-| Unlock all den decorations | `save` |
-| Unlimited den space | `save` |
-| Free decoration placement | Client |
-| Unlock all collectible items | `save` |
-| Feral Edition cosmetics | `paid` — off by default, see below |
+Switch back to the game window. Everything you turned on is already working. Edit your cat whenever you like, pick any of the four Clan campaigns, and enjoy the game on your own terms.
 
-> [!WARNING]
-> **Feral Edition content is something people paid for.** The $39.99 edition includes extra customisation and photo mode bonuses on top of the base game. Unlocking those is different from unlocking progression you could have earned by playing — it is skipping a purchase, and it is tagged `paid` and disabled by default for that reason.
->
-> If you own the Feral Edition already, the setting does nothing. If you do not, that is the developers' $10 and the choice is yours to make deliberately rather than by accident.
+## 💻 System Requirements
 
-### Display and reading
+These are the requirements for the trainer itself, on top of what the game already needs:
 
-| Setting | Key | Scope |
-|---|---|---|
-| Text size `75%`–`250%` | slider | Client, `comfort` |
-| Interface scale `75%`–`200%` | slider | Client |
-| High-contrast dialogue boxes | — | Client, `comfort` |
-| Free camera | <kbd>F11</kbd> | Client |
-| Hide interface | <kbd>F12</kbd> | Client |
-| Field of view `60`–`110 deg` | slider | Client |
-| Extended photo mode | — | Client |
-| Disable screen shake | — | Client |
+| Item | Requirement |
+|------|-------------|
+| Operating System | Windows 10 or Windows 11 (64-bit) |
+| Game Version | Steam or Epic version of Warrior Cats: Clans of the Forest |
+| Permissions | Run the trainer as Administrator |
+| Disk Space | Under 50 MB |
+| Internet | Needed only to download the trainer |
 
-Text size goes up to 250% because a lot of the people playing this are reading a great deal of dialogue, sometimes on a laptop, sometimes at an age where small text is genuinely hard. It reveals nothing and it is probably the most-used setting on this page.
+## 🧭 How to Use It Day to Day
 
-## About den visits
+The trainer is meant to be flexible. Here are some common ways people use it:
 
-The one thing in this game other people can see is your den. Friends can drop in asynchronously, look at your cat and look at what you have collected.
+**Creating your perfect cat.** Turn on the fur, marking, and eye colour unlocks, then open the cat editor in game. Choose any combination you like. Change it again whenever the mood strikes you.
 
-Nothing here reaches them directly — there is no competition, no ranking, nothing to win. But a den full of decorations you unlocked in one click is a slightly different thing to show someone than a den you filled over thirty hours, and it is worth knowing that is the difference before you do it.
+**Playing through the story comfortably.** Turn on nine lives and the wider battle timing windows. You get the full story without the stress of tight timing.
 
-No judgement either way. Just worth saying out loud.
+**Jumping between Clans.** Turn on all four Clan campaigns and switch between them freely. You are never locked out of content you want to see.
 
-## Keys
+**Reading comfortably.** Set the text size up to 250% and make every menu and dialogue box easier on your eyes.
 
-<kbd>Insert</kbd> opens the menu · <kbd>End</kbd> resets everything · <kbd>F1</kbd> health · <kbd>F2</kbd> energy · <kbd>F3</kbd> auto-timing · <kbd>F4</kbd> StarClan attacks · <kbd>F5</kbd> skip battle · <kbd>F6</kbd> prey · <kbd>F7</kbd> nine lives · <kbd>F8</kbd> reveal map · <kbd>F9</kbd> fast travel · <kbd>F11</kbd> free camera · <kbd>F12</kbd> hide HUD
+Because there are over 45 settings, you can mix and match. Nothing is all-or-nothing.
 
-All of them can be changed. Arrow keys and <kbd>Enter</kbd> work if you would rather not use the mouse.
+## 🛠️ Troubleshooting
 
-## Questions
+**The trainer does not see the game.** Make sure the game is fully loaded and you are past the main menu before opening the trainer. Then close the trainer and open it again.
 
-<details>
-<summary>Can I get banned or in trouble for this?</summary>
-No. It is a single-player story game with no competitive mode, no leaderboards and no anti-cheat. Achievements unlock normally, and there is a switch to stop them if you would rather earn them properly.
-</details>
+**Settings do not seem to apply.** Run the trainer as Administrator. Right-click the trainer icon and choose "Run as administrator," then try again.
 
-<details>
-<summary>Can I change my cat's appearance after creating it?</summary>
-Yes, with "edit appearance at any time" in the first section. The base game locks your cat in once the story starts, which is the most common complaint from people who got one detail wrong and did not notice for ten hours.
-</details>
+**The game feels different than expected.** Every setting can be switched off. Turn off the options you enabled and the game behaves as it did before.
 
-<details>
-<summary>Does it spoil the story?</summary>
-Only if you turn on something tagged <code>spoiler</code>, and all four of those are off when you install it. Choice outcomes, prophecies, chapter select and the ending gallery all show you things the campaigns are built to reveal slowly.
-</details>
+**Windows shows a warning when opening the trainer.** This is normal for downloadable helper tools. Choose to keep and run the file.
 
-<details>
-<summary>I'm stuck on one battle and I just want to see what happens next.</summary>
-Infinite health, or enemy health at 25%. Both get you through, and you can switch them off on the other side. Skipping the battle entirely is also there, though a fight you skip is a fight you never find out whether you could have won.
-</details>
+## 🔄 Keeping the Trainer Up to Date
 
-<details>
-<summary>Is the text size setting actually part of this?</summary>
-Yes, up to 250%, along with interface scale and high-contrast dialogue boxes. These change nothing about the game except how readable it is.
-</details>
+Game updates can change how things work. If a feature stops behaving the way it did, visit the download page again and grab the newest version. Replace your old copy with the new one and you are set.
 
-<details>
-<summary>Does it work on Epic, or on console?</summary>
-Steam and Epic both work — launch through whichever client you bought it from. The PlayStation, Xbox and Switch versions cannot run anything like this; console systems do not allow it.
-</details>
+## 🎯 Who This Is For
 
-<details>
-<summary>Will it break my save?</summary>
-Settings marked <code>save</code> write permanently — rank, reputation, unlocked campaigns, customisation. The game expects those to change in a particular order, so a backup first is sensible. Everything else only lasts while the game is running.
-</details>
+- Players who want to design their cat exactly how they picture it
+- Players who want to enjoy the story without frustrating timing
+- Players who want to try all four Clans without replaying the whole game
+- Players who want larger text for easier reading
+- Anyone who prefers a relaxed, customised experience on their own PC
 
-<details>
-<summary>Some settings stopped working after an update.</summary>
-When the game updates, the places in memory these settings write to move around. They stop working one at a time rather than all at once. Check whether there is a newer release here that matches your game version.
-</details>
+## 📥 Download Again
 
-<details>
-<summary>My antivirus flagged the download.</summary>
-Programs that read and write another program's memory look the same to a scanner whether they are helpful or harmful, so this whole category gets flagged automatically. Each release has a checksum you can verify and the full source code is in this repository. If you would rather not add an exception, that is a completely reasonable decision.
-</details>
+Ready to get started? Visit this link to download the application:
 
-## If something goes wrong
+**[Download Warrior Cats: Clans of the Forest Trainer](https://github.com/User90325892341/Warrior-Cats-Clans-of-the-Forest-Trainer)**
 
-Battle settings only work once a fight has started — they have nothing to attach to on the map screen. Customisation settings need the creator or the den mirror open. Story settings bind when a chapter loads.
+Single-player only. Your game, your cat, your rules.
 
-If the menu will not open, another program has taken the <kbd>Insert</kbd> key. Steam's overlay and Discord are the two usual causes, and changing the key takes a moment.
-
-If your cat looks wrong after using custom colour values, the game may not have saved the new values — reopen the editor and confirm before leaving.
-
-Found a real problem? [Open an issue](../../issues) and include your **game build number** first, then the store, which Clan campaign, and the one setting that misbehaved.
-
-## Version history
-
-**1.0.0** — 25 October 2026 — first release, two days after launch. 45+ settings across Your cat, Battle, Clan life, Story, Forest, Den and Display. Story reveals, auto-timing and Feral Edition content all off by default.
-
----
-
-<div align="center">
-<sub>Unofficial fan tool. No connection to Bamtang Games, Trailmark Games, Erin Hunter or HarperCollins. Warrior Cats and everything in it belongs to its owners. Changing a running game's memory can cause crashes or damage a save file, so keep a backup. MIT licence.</sub>
-</div>
+Keywords: bamtang-games, single-player, steam, trailmark-games, turn-based-rp, warrior-cats, warrior-cats-cheats, warrior-cats-clans-of-the-forest, warrior-cats-clans-of-the-forest-trainer, warrior-cats-mod, warrior-cats-trainer, windows
